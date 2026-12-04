@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0189-rotate-array](https://github.com/apoorv-jn24/DSA-PROBLEMS-/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/apoorv-jn24/DSA-PROBLEMS-/tree/master/0283-move-zeroes) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/apoorv-jn24/DSA-PROBLEMS-/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3884-first-matching-character-from-both-ends](https://github.com/apoorv-jn24/DSA-PROBLEMS-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1221-split-a-string-in-balanced-strings](https://github.com/apoorv-jn24/DSA-PROBLEMS-/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/apoorv-jn24/DSA-PROBLEMS-/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [3340-check-balanced-string](https://github.com/apoorv-jn24/DSA-PROBLEMS-/tree/master/3340-check-balanced-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/apoorv-jn24/DSA-PROBLEMS-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Enumeration
 |  |
 | ------- |
